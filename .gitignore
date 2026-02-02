@@ -1,0 +1,14 @@
+.idea
+
+*/.env
+*/.venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+*/.uv/
+
+.DS_Store
+*/.python-version
